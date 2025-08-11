@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: gainsboro;
+}
+h1{
+    margin-left: 35rem;
+    background-color: green;
+    margin-right: 36rem;
+    padding: 0.3rem;
+    border-radius: 1.5rem;
+    margin-top: 0.5rem;
+    color: yellow;
+}
+
+.container{
+    border: 1px solid black;
+    margin-left: 35rem;
+    margin-right: 40rem;
+    margin-top: 3rem;
+    height: 35rem;
+    border-radius: 2rem;
+    background-color: aquamarine;
+}
+.main{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.details{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+input{
+    width: 18rem;
+    height: 2.6rem;
+    border-radius: 3rem;
+    text-align: center;
+    font-size: 1.8rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: antiquewhite;
+    color: red;
+}
+#btn{
+    width: 5rem;
+    height: 2.2rem;
+    font-size: 1.7rem;
+    margin-left: 0.4rem;
+    cursor: pointer;
+    border-radius: 2rem;
+  background-color: gray;
+  color: yellow;
+}
+img{
+    width: 12rem;
+    height: 10rem;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    /* margin-left: 60rem; */
+}
+h3{
+    /* margin-bottom: 12rem; */
+    /* margin-left: 10rem; */
+    font-size: 3rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: red;
+}
+p{
+    font-size: 1.5rem;
+    margin-top: 0.8rem;
+}
